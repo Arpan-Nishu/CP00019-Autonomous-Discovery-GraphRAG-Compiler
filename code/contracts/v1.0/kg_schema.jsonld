@@ -1,0 +1,39 @@
+{
+  "@context": {
+    "bio": "https://iitg.ac.in/oes/cp00019/ontology/v1#",
+    "schema": "https://schema.org/",
+    "Compound": "bio:Compound",
+    "Target": "bio:Target",
+    "Assay": "bio:Assay",
+    "Reagent": "bio:Reagent",
+    "ProtocolStep": "bio:ProtocolStep",
+    "Paper": "bio:Paper",
+    "INHIBITS": {"@id": "bio:INHIBITS", "@type": "@id"},
+    "MODULATES": {"@id": "bio:MODULATES", "@type": "@id"},
+    "MEASURED_BY": {"@id": "bio:MEASURED_BY", "@type": "@id"},
+    "INCOMPATIBLE_WITH": {"@id": "bio:INCOMPATIBLE_WITH", "@type": "@id"},
+    "paper_pmid": "bio:paperPmid",
+    "sentence_id": "bio:sentenceId",
+    "extraction_confidence": "bio:extractionConfidence"
+  },
+  "version": "1.0",
+  "allowed_node_types": [
+    "Compound",
+    "Target",
+    "Assay",
+    "Reagent",
+    "ProtocolStep",
+    "Paper"
+  ],
+  "allowed_edge_types": [
+    "INHIBITS",
+    "MODULATES",
+    "MEASURED_BY",
+    "INCOMPATIBLE_WITH"
+  ],
+  "required_edge_provenance": [
+    "paper_pmid",
+    "sentence_id",
+    "extraction_confidence"
+  ]
+}

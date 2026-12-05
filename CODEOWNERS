@@ -1,0 +1,15 @@
+# Code ownership per OES Capstone Track
+* @arpannishu
+/code/contracts/ @arpannishu
+/code/src/kg_extractor.py # Hitendra Kumar Dewangan (23035010313)
+/tracks/track-a1-hitendra/ # Hitendra Kumar Dewangan (23035010313)
+/code/src/graphsage_scorer.py # Ashutosh Yadav (23035010693)
+/tracks/track-a2-ashutosh/ # Ashutosh Yadav (23035010693)
+/code/src/constrained_reasoner.py # Ankur (23035010351)
+/tracks/track-b-ankur/ # Ankur (23035010351)
+/code/src/prompt_firewall.py # Sudhanshu Shekhar (23035010297)
+/tracks/track-c1-sudhanshu/ # Sudhanshu Shekhar (23035010297)
+/code/src/redteam_verifier.py # Sumit Rana (23035010608)
+/tracks/track-c2-sumit/ # Sumit Rana (23035010608)
+/code/src/ast_protocol_compiler.py # Vaishnavi Balkawade (23035010029)
+/tracks/track-d-vaishnavi/ # Vaishnavi Balkawade (23035010029)
