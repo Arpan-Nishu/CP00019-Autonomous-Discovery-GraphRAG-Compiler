@@ -26,7 +26,7 @@ python3 src/ast_protocol_compiler.py
 
 ### Way C — Official GitHub Branch & Pull Request Workflow
 ```bash
-git clone https://github.com/arpannishu/CP00019-Autonomous-Discovery-GraphRAG-Compiler.git
+git clone https://github.com/Arpan-Nishu/CP00019-Autonomous-Discovery-GraphRAG-Compiler.git
 cd CP00019-Autonomous-Discovery-GraphRAG-Compiler
 git checkout track-d-vaishnavi
 python3 -m pytest -v code/tests/
