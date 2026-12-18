@@ -1,8 +1,8 @@
-"""Track implementation starter module (constrained_reasoner) for IITG OES Capstone CP00019.
+"""Mentor-maintained baseline reasoning contract bridge (constrained_reasoner) for IITG OES Capstone CP00019.
 
-Maintainer: Ankur (23035010351, ankur0351@op.iitg.ac.in)
-Track: Track B: Reasoning Owner
-Branch: track-b-ankur
+Maintainer: Mentor Baseline Contract Bridge (Arpan Nishu, 246106004, n.arpan@iitg.ac.in)
+Track: Baseline HypothesisPlan Contract Bridge (SubgraphContext -> HypothesisPlan)
+Branch: contracts/v1.0-freeze
 """
 
 from pathlib import Path
@@ -32,9 +32,9 @@ def run_track_step(payload: Dict[str, Any] = None) -> Dict[str, Any]:
     ok, violations = ast_bio_linter(proto.python_code, env)
     return {
         "cohort": "CP00019",
-        "student": "Ankur",
-        "roll_no": "23035010351",
-        "track": "Track B: Reasoning Owner",
+        "student": "Mentor Baseline Contract (Arpan Nishu)",
+        "roll_no": "246106004",
+        "track": "Baseline HypothesisPlan Contract Bridge",
         "module": "constrained_reasoner",
         "seed_nodes": len(ctx.seed_nodes),
         "supporting_paths": len(plan.supporting_paths),
