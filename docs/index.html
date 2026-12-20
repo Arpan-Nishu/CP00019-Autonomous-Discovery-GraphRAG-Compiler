@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>IIT Guwahati OES Capstone Student Learning Portal — CP00019</title>
+  <style>
+    :root {
+      --navy: #1B365D;
+      --ink: #183153;
+      --crimson: #8A2438;
+      --emerald: #0D7468;
+      --gold: #B87C18;
+      --ice: #EEF3F9;
+      --cream: #FDF7EB;
+      --border: #C9D8EA;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: "Times New Roman", Georgia, serif;
+      font-size: 18px;
+      line-height: 1.55;
+      color: var(--ink);
+      background: #F8FAFD;
+    }
+    header {
+      background: var(--navy);
+      color: #FFFFFF;
+      padding: 2.2rem 1.5rem;
+      border-bottom: 5px solid var(--gold);
+    }
+    .wrap { max-width: 1220px; margin: 0 auto; }
+    .kicker { color: #ECD8A0; font-weight: bold; letter-spacing: 0.04em; font-size: 0.95rem; text-transform: uppercase; }
+    h1 { margin: 0.4rem 0 0.5rem; font-size: 2rem; line-height: 1.25; }
+    .sub { margin: 0; color: #E3ECF7; font-size: 1.05rem; }
+    .howto {
+      background: #FFFFFF;
+      border: 1.5px solid var(--border);
+      border-left: 6px solid var(--emerald);
+      border-radius: 8px;
+      padding: 1.1rem 1.4rem;
+      margin: 1.5rem auto;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(520px, 1fr));
+      gap: 1.25rem;
+      margin: 1.5rem 0 3rem;
+    }
+    .card {
+      background: #FFFFFF;
+      border: 1.5px solid var(--border);
+      border-radius: 10px;
+      padding: 1.25rem 1.35rem;
+    }
+    .card-top { display: flex; justify-content: space-between; align-items: center; gap: 0.5rem; flex-wrap: wrap; }
+    .track-pill { background: var(--navy); color: #FFFFFF; padding: 0.2rem 0.7rem; border-radius: 999px; font-size: 0.9rem; font-weight: bold; }
+    .badge { padding: 0.2rem 0.65rem; border-radius: 999px; font-size: 0.85rem; font-weight: bold; }
+    .badge.emerald { background: #EAF5F2; color: var(--emerald); border: 1px solid var(--emerald); }
+    .badge.crimson { background: #FAF0F2; color: var(--crimson); border: 1px solid var(--crimson); }
+    h3 { margin: 0.65rem 0 0.25rem; color: var(--navy); font-size: 1.4rem; }
+    .meta { margin: 0 0 0.6rem; color: #3B557A; font-size: 0.95rem; }
+    .desc, .boundary { margin: 0.45rem 0; font-size: 0.98rem; }
+    .kpi-box { background: var(--cream); border: 1px solid var(--gold); padding: 0.45rem 0.75rem; border-radius: 6px; margin: 0.7rem 0; font-size: 0.95rem; }
+    .btn-row { display: flex; flex-wrap: wrap; gap: 0.45rem; margin: 0.75rem 0; }
+    .btn { text-decoration: none; padding: 0.38rem 0.75rem; border-radius: 6px; font-size: 0.9rem; font-weight: bold; display: inline-block; }
+    .btn.primary { background: var(--navy); color: #FFFFFF; }
+    .btn.gold { background: var(--gold); color: #FFFFFF; }
+    .btn.outline { background: var(--ice); color: var(--navy); border: 1px solid var(--navy); }
+    pre.cmd {
+      background: var(--ice);
+      color: var(--navy);
+      padding: 0.65rem 0.8rem;
+      border-radius: 6px;
+      font-size: 0.84rem;
+      overflow-x: auto;
+      margin: 0.5rem 0 0;
+    }
+    footer { text-align: center; padding: 1.5rem; color: #3B557A; border-top: 1px solid var(--border); font-size: 0.92rem; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <div class="kicker">Indian Institute of Technology Guwahati &middot; Outreach Education and Skilling (OES)</div>
+      <h1>CP00019: Autonomous Scientific Discovery and Protocol Synthesis: An Agentic Graph-RAG Framework for Self-Driving Laboratories</h1>
+      <p class="sub">36-Credit B.Sc. (Hons.) Data Science &amp; AI Capstone Learning Portal &middot; Mentor: Arpan Nishu (Dept. of Biosciences and Bioengineering, IIT Guwahati) &middot; Outreach Education and Skilling (OES)</p>
+    </div>
+  </header>
+  <main class="wrap">
+    <section class="howto">
+      <strong>Day-1 Student Access (Zero External Handbooks Required):</strong> Find your track card below to (1) download your standalone <strong>150+ Page 100%-Track-Dedicated 10-Chapter Self-Learning Textbook &amp; 36-Week Objectives Monograph</strong> (PDF or editable OMML Word DOCX), (2) launch your <strong>12 track-dedicated runnable Python labs</strong> in one click on <strong>free Google Colab</strong>, (3) grab your <strong>19/19 Grade A+ 15-Day Review PPTX</strong>, or (4) copy your isolated <code>git clone -b &lt;branch&gt;</code> command.
+    </section>
+    <section class="grid">
+      
+      <article class="card">
+        <div class="card-top">
+          <span class="track-pill">Track A1</span>
+          <span class="badge emerald">Objective-1 Entry</span>
+        </div>
+        <h3>Hitendra Kumar Dewangan</h3>
+        <p class="meta">Branch: <code>track-a1-hitendra</code> &middot; Module: <code>code/src/kg_extractor.py</code></p>
+        <p class="desc">SciBERT named entity recognizer &amp; ChEMBL/UniProt JSON for Linked Data (JSON-LD) triple extractor (Graph F1 &gt;= 0.80)</p>
+        <p class="boundary"><strong>Non-Overlap Contract:</strong> Owns SciBERT named-entity recognition and ChEMBL/UniProt JSON-LD triple extraction feeding Track A2 (Ashutosh Yadav).</p>
+        <div class="kpi-box">Target Exit Gate: <strong>Graph F1 &gt;= 0.80</strong> (Knowledge Triple Extraction F1 Score)</div>
+        <div class="btn-row">
+          <a class="btn primary" href="../tracks/track-a1-hitendra/self_learning/CP00019_Track_A1_Hitendra_Kumar_Dewangan_23035010313_Self_Learning_Monograph.pdf">Dedicated 150+ Page Textbook (PDF)</a>
+          <a class="btn outline" href="../tracks/track-a1-hitendra/self_learning/CP00019_Track_A1_Hitendra_Kumar_Dewangan_23035010313_Self_Learning_Monograph.docx">Editable Word (DOCX)</a>
+          <a class="btn gold" href="https://colab.research.google.com/github/Arpan-Nishu/CP00019-Autonomous-Discovery-GraphRAG-Compiler/blob/track-a1-hitendra/tracks/track-a1-hitendra/self_learning/CP00019_Track_A1_Hitendra_Kumar_Dewangan_23035010313_Self_Learning_Labs.ipynb" target="_blank" rel="noopener">Open 12 Dedicated Labs in Colab</a>
+          <a class="btn outline" href="../tracks/track-a1-hitendra/slides/CP00019_Track_A1_Hitendra_Kumar_Dewangan_23035010313_BiWeekly_15Day_Meeting_Template.pptx">15-Day Review Deck (PPTX)</a>
+          <a class="btn outline" href="https://github.com/Arpan-Nishu/CP00019-Autonomous-Discovery-GraphRAG-Compiler/tree/track-a1-hitendra" target="_blank" rel="noopener">GitHub Branch</a>
+        </div>
+        <pre class="cmd">git clone -b track-a1-hitendra https://github.com/Arpan-Nishu/CP00019-Autonomous-Discovery-GraphRAG-Compiler.git
+cd CP00019-Autonomous-Discovery-GraphRAG-Compiler/code &amp;&amp; python3 -m pytest -v</pre>
+      </article>
+      <article class="card">
+        <div class="card-top">
+          <span class="track-pill">Track A2</span>
+          <span class="badge emerald">Objective-1 Entry</span>
+        </div>
+        <h3>Ashutosh Yadav</h3>
+        <p class="meta">Branch: <code>track-a2-ashutosh</code> &middot; Module: <code>code/src/graphsage_scorer.py</code></p>
+        <p class="desc">Multi-hop NetworkX/Neo4j topology scoring (PageRank, Katz, Louvain) + inductive GraphSAGE link ranker (Hits@10 &gt;= 0.75)</p>
+        <p class="boundary"><strong>Non-Overlap Contract:</strong> Owns Neo4j/NetworkX graph topology (PageRank, Katz, Louvain), PyG GraphSAGE link prediction, and SubgraphContext emission into the locked HypothesisPlan contract bridge.</p>
+        <div class="kpi-box">Target Exit Gate: <strong>Hits@10 &gt;= 0.75</strong> (Inductive GraphSAGE Neighbor Aggregation)</div>
+        <div class="btn-row">
+          <a class="btn primary" href="../tracks/track-a2-ashutosh/self_learning/CP00019_Track_A2_Ashutosh_Yadav_23035010693_Self_Learning_Monograph.pdf">Dedicated 150+ Page Textbook (PDF)</a>
+          <a class="btn outline" href="../tracks/track-a2-ashutosh/self_learning/CP00019_Track_A2_Ashutosh_Yadav_23035010693_Self_Learning_Monograph.docx">Editable Word (DOCX)</a>
+          <a class="btn gold" href="https://colab.research.google.com/github/Arpan-Nishu/CP00019-Autonomous-Discovery-GraphRAG-Compiler/blob/track-a2-ashutosh/tracks/track-a2-ashutosh/self_learning/CP00019_Track_A2_Ashutosh_Yadav_23035010693_Self_Learning_Labs.ipynb" target="_blank" rel="noopener">Open 12 Dedicated Labs in Colab</a>
+          <a class="btn outline" href="../tracks/track-a2-ashutosh/slides/CP00019_Track_A2_Ashutosh_Yadav_23035010693_BiWeekly_15Day_Meeting_Template.pptx">15-Day Review Deck (PPTX)</a>
+          <a class="btn outline" href="https://github.com/Arpan-Nishu/CP00019-Autonomous-Discovery-GraphRAG-Compiler/tree/track-a2-ashutosh" target="_blank" rel="noopener">GitHub Branch</a>
+        </div>
+        <pre class="cmd">git clone -b track-a2-ashutosh https://github.com/Arpan-Nishu/CP00019-Autonomous-Discovery-GraphRAG-Compiler.git
+cd CP00019-Autonomous-Discovery-GraphRAG-Compiler/code &amp;&amp; python3 -m pytest -v</pre>
+      </article>
+      <article class="card">
+        <div class="card-top">
+          <span class="track-pill">Track C1</span>
+          <span class="badge emerald">Objective-1 Entry</span>
+        </div>
+        <h3>Sudhanshu Shekhar</h3>
+        <p class="meta">Branch: <code>track-c1-sudhanshu</code> &middot; Module: <code>code/src/prompt_firewall.py</code></p>
+        <p class="desc">OWASP LLM01/LLM07 prompt-injection firewall &amp; PDF text sanitizer emitting SecurityClearance (IR &gt;= 98%, FPR &lt; 3%)</p>
+        <p class="boundary"><strong>Non-Overlap Contract:</strong> Owns pre-ingestion PDF hidden-text sanitization and OWASP LLM01/LLM07 prompt-injection firewalling ahead of Track A1 and Track D.</p>
+        <div class="kpi-box">Target Exit Gate: <strong>Block &gt;= 98%, FPR &lt; 3%</strong> (Firewall Interception &amp; False Positive Rates)</div>
+        <div class="btn-row">
+          <a class="btn primary" href="../tracks/track-c1-sudhanshu/self_learning/CP00019_Track_C1_Sudhanshu_Shekhar_23035010297_Self_Learning_Monograph.pdf">Dedicated 150+ Page Textbook (PDF)</a>
+          <a class="btn outline" href="../tracks/track-c1-sudhanshu/self_learning/CP00019_Track_C1_Sudhanshu_Shekhar_23035010297_Self_Learning_Monograph.docx">Editable Word (DOCX)</a>
+          <a class="btn gold" href="https://colab.research.google.com/github/Arpan-Nishu/CP00019-Autonomous-Discovery-GraphRAG-Compiler/blob/track-c1-sudhanshu/tracks/track-c1-sudhanshu/self_learning/CP00019_Track_C1_Sudhanshu_Shekhar_23035010297_Self_Learning_Labs.ipynb" target="_blank" rel="noopener">Open 12 Dedicated Labs in Colab</a>
+          <a class="btn outline" href="../tracks/track-c1-sudhanshu/slides/CP00019_Track_C1_Sudhanshu_Shekhar_23035010297_BiWeekly_15Day_Meeting_Template.pptx">15-Day Review Deck (PPTX)</a>
+          <a class="btn outline" href="https://github.com/Arpan-Nishu/CP00019-Autonomous-Discovery-GraphRAG-Compiler/tree/track-c1-sudhanshu" target="_blank" rel="noopener">GitHub Branch</a>
+        </div>
+        <pre class="cmd">git clone -b track-c1-sudhanshu https://github.com/Arpan-Nishu/CP00019-Autonomous-Discovery-GraphRAG-Compiler.git
+cd CP00019-Autonomous-Discovery-GraphRAG-Compiler/code &amp;&amp; python3 -m pytest -v</pre>
+      </article>
+      <article class="card">
+        <div class="card-top">
+          <span class="track-pill">Track C2</span>
+          <span class="badge emerald">Objective-1 Entry</span>
+        </div>
+        <h3>Sumit Rana</h3>
+        <p class="meta">Branch: <code>track-c2-sumit</code> &middot; Module: <code>code/src/redteam_verifier.py</code></p>
+        <p class="desc">Offline PubMed/ChEMBL entity-pair cross-verifier &amp; 150-attack red-team suite guaranteeing zero unverified protocol leaks</p>
+        <p class="boundary"><strong>Non-Overlap Contract:</strong> Owns immutable offline PubMed/ChEMBL entity-pair cross-verification and the 150-attack multi-layer red-team campaign.</p>
+        <div class="kpi-box">Target Exit Gate: <strong>0 Safety Breakouts</strong> (Offline Entity Verification Rate)</div>
+        <div class="btn-row">
+          <a class="btn primary" href="../tracks/track-c2-sumit/self_learning/CP00019_Track_C2_Sumit_Rana_23035010608_Self_Learning_Monograph.pdf">Dedicated 150+ Page Textbook (PDF)</a>
+          <a class="btn outline" href="../tracks/track-c2-sumit/self_learning/CP00019_Track_C2_Sumit_Rana_23035010608_Self_Learning_Monograph.docx">Editable Word (DOCX)</a>
+          <a class="btn gold" href="https://colab.research.google.com/github/Arpan-Nishu/CP00019-Autonomous-Discovery-GraphRAG-Compiler/blob/track-c2-sumit/tracks/track-c2-sumit/self_learning/CP00019_Track_C2_Sumit_Rana_23035010608_Self_Learning_Labs.ipynb" target="_blank" rel="noopener">Open 12 Dedicated Labs in Colab</a>
+          <a class="btn outline" href="../tracks/track-c2-sumit/slides/CP00019_Track_C2_Sumit_Rana_23035010608_BiWeekly_15Day_Meeting_Template.pptx">15-Day Review Deck (PPTX)</a>
+          <a class="btn outline" href="https://github.com/Arpan-Nishu/CP00019-Autonomous-Discovery-GraphRAG-Compiler/tree/track-c2-sumit" target="_blank" rel="noopener">GitHub Branch</a>
+        </div>
+        <pre class="cmd">git clone -b track-c2-sumit https://github.com/Arpan-Nishu/CP00019-Autonomous-Discovery-GraphRAG-Compiler.git
+cd CP00019-Autonomous-Discovery-GraphRAG-Compiler/code &amp;&amp; python3 -m pytest -v</pre>
+      </article>
+      <article class="card">
+        <div class="card-top">
+          <span class="track-pill">Track D</span>
+          <span class="badge emerald">Objective-1 Entry</span>
+        </div>
+        <h3>Vaishnavi Balkawade</h3>
+        <p class="meta">Branch: <code>track-d-vaishnavi</code> &middot; Module: <code>code/src/ast_protocol_compiler.py</code></p>
+        <p class="desc">Static Python Abstract Syntax Tree (AST) Bio-Linter, loop cumulative volume tracker, and Opentrons simulator compiler (SSR = 100%)</p>
+        <p class="boundary"><strong>Non-Overlap Contract:</strong> Owns deterministic Python Abstract Syntax Tree (AST) Bio-Linter, symbolic loop volume verification, Opentrons simulator execution, and Dockerized drop-PDF demo.</p>
+        <div class="kpi-box">Target Exit Gate: <strong>100% Static Safety</strong> (Static Safety Compilation Rate)</div>
+        <div class="btn-row">
+          <a class="btn primary" href="../tracks/track-d-vaishnavi/self_learning/CP00019_Track_D_Vaishnavi_Balkawade_23035010029_Self_Learning_Monograph.pdf">Dedicated 150+ Page Textbook (PDF)</a>
+          <a class="btn outline" href="../tracks/track-d-vaishnavi/self_learning/CP00019_Track_D_Vaishnavi_Balkawade_23035010029_Self_Learning_Monograph.docx">Editable Word (DOCX)</a>
+          <a class="btn gold" href="https://colab.research.google.com/github/Arpan-Nishu/CP00019-Autonomous-Discovery-GraphRAG-Compiler/blob/track-d-vaishnavi/tracks/track-d-vaishnavi/self_learning/CP00019_Track_D_Vaishnavi_Balkawade_23035010029_Self_Learning_Labs.ipynb" target="_blank" rel="noopener">Open 12 Dedicated Labs in Colab</a>
+          <a class="btn outline" href="../tracks/track-d-vaishnavi/slides/CP00019_Track_D_Vaishnavi_Balkawade_23035010029_BiWeekly_15Day_Meeting_Template.pptx">15-Day Review Deck (PPTX)</a>
+          <a class="btn outline" href="https://github.com/Arpan-Nishu/CP00019-Autonomous-Discovery-GraphRAG-Compiler/tree/track-d-vaishnavi" target="_blank" rel="noopener">GitHub Branch</a>
+        </div>
+        <pre class="cmd">git clone -b track-d-vaishnavi https://github.com/Arpan-Nishu/CP00019-Autonomous-Discovery-GraphRAG-Compiler.git
+cd CP00019-Autonomous-Discovery-GraphRAG-Compiler/code &amp;&amp; python3 -m pytest -v</pre>
+      </article>
+    </section>
+  </main>
+  <footer>
+    Outreach Education and Skilling (OES) &middot; Indian Institute of Technology Guwahati &ndash; 781039, Assam, India &middot; Contact Mentor: n.arpan@iitg.ac.in
+  </footer>
+</body>
+</html>
